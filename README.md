@@ -1,0 +1,11 @@
+# media-hub
+
+Claude가 만든 영상·콘텐츠 원본 보관용 저장소입니다.
+유튜브(Metricool) 업로드용 공개 링크로 사용합니다. 이 저장소에는 콘텐츠 파일만 둡니다.
+
+## 목록
+
+| 날짜 | 파일 | 유튜브 |
+|---|---|---|
+| 2026-12-17 | videos/2026-12/2026-12-17-shipyard-collab.mp4 | https://www.youtube.com/watch?v=f75uIVw6P5Y |
+| 2026-12-17 | videos/2026-12/2026-12-17-ammonia-piping.mp4 | https://www.youtube.com/watch?v=QKtj3WSS4hg |
