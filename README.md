@@ -15,3 +15,9 @@ Claude가 만든 영상·콘텐츠 원본 보관용 저장소입니다.
 | 2026-12-18 | videos/2026-12/bulmeong-sea-10min-v2.mp4 | https://www.youtube.com/watch?v=JCvtX-4xVRU |
 | 2026-12-18 | videos/2026-12/bulmeong-jirisan-10min-v2.mp4 | https://www.youtube.com/watch?v=pIEQTNwcHoE |
 | 2026-12-18 | videos/2026-12/bulmeong-alps-10min-v2.mp4 | https://www.youtube.com/watch?v=fqrKQnPaD0w |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep10-buckling.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep11-wake.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep12-insulation.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep13-buoyancy.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep14-static-friction.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-22 | videos/2026-12/kimgonghak-ep15-resonance.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
