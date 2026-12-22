@@ -71,6 +71,6 @@ pip install --break-system-packages cairocffi opencv-python-headless numpy scipy
 ## 저장
 
 - 영상: `videos/YYYY-MM/kimgonghak-epNN-영문용어.mp4` (한 파일 90MB 이하)
-- 예약표: `schedules/kimgonghak-queue.md`에 순서대로 추가, 상태는 `대기`. **기존 상태 칸은 절대 바꾸지 않는다** (피클이 기록)
+- 예약표: `schedules/kimgonghak-queue.md`에 순서대로 추가, 상태는 `대기`. 공개 예정은 두 예약표의 가장 늦은 공개 시각 바로 다음 시간대부터(07:30 · 12:30 · 20:00, 하루 3편) 배정하되, 이틀 뒤보다 이르면 이틀 뒤 07:30부터 배정한다. **기존 상태 칸은 절대 바꾸지 않는다** (피클이 기록)
 - 제목: `한글 질문? 용어 | English Term · 인생역학 EP.NN #Shorts` / 설명: 한글 두 문장 이내
 - 같은 번호가 이미 있으면 다시 만들지 않는다

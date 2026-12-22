@@ -7,9 +7,9 @@
 
 ## 공통 설정
 
-- 쇼츠 · 예약 후 전체 공개 · 아동용 아님 · 매일 20:00 (한국시간)
-- 하루 1편, EP 번호 순서대로. 영상 끝의 다음 편 예고가 이어지므로 순서를 바꾸지 않는다.
-- 일일 업로드 한도에 걸리면 멈추고, 남은 편을 순서대로 하루씩 미룬다.
+- 쇼츠 · 예약 후 전체 공개 · 아동용 아님
+- 하루 3편(07:30 · 12:30 · 20:00, 한국시간)을 **공개 하루 전에** 예약 업로드한다. EP 번호 순서대로. 영상 끝의 다음 편 예고가 이어지므로 순서를 바꾸지 않는다.
+- 일일 업로드 한도에 걸리면 멈추고, 남은 편은 번호 순서를 지켜 다음 빈 시간대로 미루고 공개 예정 칸을 고친다. 이 대기열 뒤에는 `kimgonghak-queue.md`가 이어진다.
 - 올리기 전 같은 EP가 이미 공개·예약돼 있는지 확인한다. 올린 뒤 아래 상태 칸에 영상 링크를 적는다.
 
 ## 일정
@@ -18,10 +18,10 @@
 |---|---|---|---|
 | 10 | 2026-12-23 (수) 20:00 | [kimgonghak-ep10-buckling.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep10-buckling.mp4) | [https://youtube.com/shorts/Le03Bz1y_1M](https://youtube.com/shorts/Le03Bz1y_1M) |
 | 11 | 2026-12-24 (목) 20:00 | [kimgonghak-ep11-wake.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep11-wake.mp4) | [https://youtube.com/shorts/kuFDweKFKHM](https://youtube.com/shorts/kuFDweKFKHM) |
-| 12 | 2026-12-25 (금) 20:00 | [kimgonghak-ep12-insulation.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep12-insulation.mp4) | 대기 |
-| 13 | 2026-12-26 (토) 20:00 | [kimgonghak-ep13-buoyancy.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep13-buoyancy.mp4) | 대기 |
-| 14 | 2026-12-27 (일) 20:00 | [kimgonghak-ep14-static-friction.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep14-static-friction.mp4) | 대기 |
-| 15 | 2026-12-28 (월) 20:00 | [kimgonghak-ep15-resonance.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep15-resonance.mp4) | 대기 |
+| 12 | 2026-12-24 (목) 12:30 | [kimgonghak-ep12-insulation.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep12-insulation.mp4) | 대기 |
+| 13 | 2026-12-24 (목) 20:00 | [kimgonghak-ep13-buoyancy.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep13-buoyancy.mp4) | 대기 |
+| 14 | 2026-12-25 (금) 07:30 | [kimgonghak-ep14-static-friction.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep14-static-friction.mp4) | 대기 |
+| 15 | 2026-12-25 (금) 12:30 | [kimgonghak-ep15-resonance.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep15-resonance.mp4) | 대기 |
 
 ## 제목·설명
 
