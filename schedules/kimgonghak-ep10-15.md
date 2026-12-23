@@ -18,7 +18,7 @@
 |---|---|---|---|
 | 10 | 2026-12-23 (수) 20:00 | [kimgonghak-ep10-buckling.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep10-buckling.mp4) | [https://youtube.com/shorts/Le03Bz1y_1M](https://youtube.com/shorts/Le03Bz1y_1M) |
 | 11 | 2026-12-24 (목) 20:00 | [kimgonghak-ep11-wake.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep11-wake.mp4) | [https://youtube.com/shorts/kuFDweKFKHM](https://youtube.com/shorts/kuFDweKFKHM) |
-| 12 | 2026-12-25 (금) 07:30 | [kimgonghak-ep12-insulation.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep12-insulation.mp4) | 대기 |
+| 12 | 2026-12-25 (금) 07:30 | [kimgonghak-ep12-insulation.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep12-insulation.mp4) | [https://youtube.com/shorts/khanF9Q5yTU](https://youtube.com/shorts/khanF9Q5yTU) |
 | 13 | 2026-12-25 (금) 12:30 | [kimgonghak-ep13-buoyancy.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep13-buoyancy.mp4) | 대기 |
 | 14 | 2026-12-25 (금) 20:00 | [kimgonghak-ep14-static-friction.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep14-static-friction.mp4) | 대기 |
 | 15 | 2026-12-26 (토) 07:30 | [kimgonghak-ep15-resonance.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep15-resonance.mp4) | 대기 |
