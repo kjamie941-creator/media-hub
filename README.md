@@ -21,3 +21,6 @@ Claude가 만든 영상·콘텐츠 원본 보관용 저장소입니다.
 | 2026-12-22 | videos/2026-12/kimgonghak-ep13-buoyancy.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
 | 2026-12-22 | videos/2026-12/kimgonghak-ep14-static-friction.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
 | 2026-12-22 | videos/2026-12/kimgonghak-ep15-resonance.mp4 | 김공학 예약 대기 (schedules/kimgonghak-ep10-15.md) |
+| 2026-12-23 | videos/2026-12/kimgonghak-ep16-arch.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
+| 2026-12-23 | videos/2026-12/kimgonghak-ep17-doppler-effect.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
+| 2026-12-23 | videos/2026-12/kimgonghak-ep18-impulse.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
