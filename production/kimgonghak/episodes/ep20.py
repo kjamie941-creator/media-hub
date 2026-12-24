@@ -1,7 +1,7 @@
 # EP.20 응력집중 | 사용: python3 ep20.py [정지화면 프레임,쉼표] / python3 ep20.py music
 import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from lib import *
-LINES=[('금 끝에 왜 구멍을 뚫을까요?','Why drill a hole where a crack ends?'),('당기는 힘은 금을 돌아서','The pull has to go around the crack,'),('뾰족한 끝에 한꺼번에 몰립니다.','and it crowds at the sharp tip.'),('이 [[응력집중]]이 금을 키웁니다.','This [[stress concentration]] feeds it.'),('끝이 둥글면 힘이 덜 몰립니다.','Round the tip, and it crowds less.'),('말이 점점 날카로워지던 밤,','The night our words kept sharpening,'),('너는 하던 말을 멈추고 일어나','you stopped, stood up,'),('물 두 잔을 떠 왔습니다.','and came back with two glasses of water.'),('그 짧은 틈은 무엇을 멈췄을까요?','What did that small pause stop?')]
+LINES=[('금 끝에 왜 구멍을 뚫을까요?','Why drill a hole where a crack ends?'),('당기는 힘은 금을 돌아서','The pull has to go around the crack,'),('뾰족한 끝에 한꺼번에 몰립니다.','and it crowds at the sharp tip.'),('이 [[응력집중]]이 금을 키웁니다.','This [[stress concentration]] feeds it.'),('끝이 둥글면 힘이 덜 몰리죠.','Round the tip, and it crowds less.'),('말이 점점 날카로워지던 밤,','The night our words kept sharpening,'),('너는 하던 말을 멈추고 일어나','you stopped, stood up,'),('물 두 잔을 떠 왔습니다.','and came back with two glasses of water.'),('그 짧은 틈은 무엇을 멈췄을까요?','What did that small pause stop?')]
 TS=[0,2.8,5.4,8.4,11.4,14.4,17.2,20.4,23.6,30]
 X0,YC,PW,PH=0,705,1080,335      # 넓은 판의 일부(계산은 위아래 900px까지): 금 높이, 보이는 너비, 판 반높이(px)
 HE=2.5;NX,NY,NV=int(PW/HE),360,int(PH/HE);RH=56
@@ -31,10 +31,9 @@ def fields():
         with Pool(2) as p:o=p.starmap(solve,jobs)
         np.savez(fn,f=np.stack([q[0] for q in o]),u=np.stack([q[1] for q in o]))
     z=np.load(fn);return z['f'],z['u']
-def state(t):     # 금 길이, 구멍 반지름
-    if t<3.1:return 400,RH
-    if t<13.9:return 400+120*ease((t-8.6)/2.4),RH*ease((t-11.5)/.9)
-    q=t-14.5;return 200+230*sum(ease((q-b)/.5)*w for b,w in((.1,.22),(.8,.2),(1.45,.3),(2.1,.28))),RH*ease((t-20.5)/1.1)
+def state(t):     # 금 길이, 구멍 반지름: 금은 자라기만 하고 구멍은 한 번만 생긴다
+    a=240+60*ease((t-.2)/2.4)+20*ease((t-3)/5)+40*ease((t-8.6)/2.4)+70*sum(ease((t-14.5-b)/.5)*w for b,w in((.1,.22),(.8,.2),(1.45,.3),(2.1,.28)))
+    return a,RH*ease((t-20.5)/1.1)
 def draw_all(st):
     FF,UU=fields();NA=len(AS);oA=orb(44,(206,118,34),(255,190,96),glow=.9);oB=orb(44,(70,120,192),(160,206,255),glow=.8)
     UM=UU[AS.index(400)].max()
@@ -71,7 +70,7 @@ def draw_all(st):
     def draw(c,fr,S,t,n,want):
         if not want:return
         a,r=state(t);im,u=layer(a,r,t);w=0;old=None
-        for tc,lo in((3.1,2.8),(13.9,13.6)):       # 장면 바꿈은 겹쳐 넘긴다
+        for tc,lo in():       # 장면 바꿈은 겹쳐 넘긴다
             if lo<=t<tc+.35:
                 w=ease((t-lo)/(tc+.35-lo));pa,pr=state(lo);na,nr=state(tc+.35);i1,u1=layer(pa,pr,t);i2,u2=layer(na,nr,t);im=i1*(1-w)+i2*w;old=((pa,pr,u1),(na,nr,u2))
         im*=ed[...,None];S.flush();y0=YC-PH;R=fr[y0:y0+2*PH,X0:X0+PW,:3]
@@ -83,12 +82,15 @@ def draw_all(st):
                 b=YC+sg*(PH+10);e=YC+sg*(PH+54+k);c.set_source_rgba(.62,.80,1,.9);c.set_line_width(5);c.move_to(x,b);c.line_to(x,e-sg*18);c.stroke();c.move_to(x,e);c.line_to(x-11,e-sg*20);c.line_to(x+11,e-sg*20);c.close_path();c.fill()
         if old:crack(c,*old[0],1-w);crack(c,*old[1],w)
         else:crack(c,a,r,u,1)
-        fl=(1-min(1,r/20))*(1-w if t>10 else w if old else 1)   # 뾰족한 끝에서만 치솟는 응력
+        fl=1-min(1,r/20)   # 뾰족한 끝에서만 치솟는 응력
         if fl>0:
-            x=X0+a;k=fl*(.8+.2*math.sin(t*7))*(.75+.25*ease((t-5.4)/.6) if t<13 else .55+.45*ease((t-14.6)/2.6));c.set_operator(C.OPERATOR_ADD)
+            x=X0+a;k=fl*(.8+.2*math.sin(t*7))*(.7+.15*ease((t-5.4)/.6)+.15*ease((t-14.6)/2.6));c.set_operator(C.OPERATOR_ADD)
             for R0,co,al in((120,(1,.30,.08),.55),(38,(1,.72,.40),.95)):
                 g=C.RadialGradient(x+4,YC,0,x+4,YC,R0);g.add_color_stop_rgba(0,*co,al*k);g.add_color_stop_rgba(.4,*co,al*k*.35);g.add_color_stop_rgba(1,*co,0);c.set_source(g);c.new_path();c.arc(x+4,YC,R0,0,7);c.fill()
             c.set_operator(C.OPERATOR_OVER)
+        q=ease((t-11.5)/.7)*(1-ease((t-13.8)/.6))
+        if q>0:                                     # 끝을 둥글게 한다면: 점선으로만 미리 보인다
+            c.new_path();c.arc(X0+a,YC,RH,0,7);c.set_source_rgba(1,.86,.62,.95*q);c.set_line_width(4);c.set_dash([14,10],t*14);c.stroke();c.set_dash([])
         z=ease((t-14.5)/.7)
         if z>0:
             if r>2:                                 # 물 한 잔을 위에서 본 듯한 구멍

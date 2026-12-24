@@ -3,17 +3,17 @@ import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__f
 from lib import *
 LINES=[('아무도 안 밀었는데 왜 빨라질까?','No one pushed. Why is it faster?'),('밖에서 돌리거나 막지 않을 때','With nothing outside to turn or slow it,'),('안으로 모이면 더 빨리 돕니다.','whatever draws in spins faster.'),('[[각운동량]]은 그대로여서입니다.','Its [[angular momentum]] stays the same.'),('원이 작아지면 한 바퀴도 짧아지죠.','Smaller circle, shorter lap.'),('달력의 마지막 장 앞에서','At the last page of the calendar,'),('올해 만난 이름을 세어 봤습니다.','I counted the people I’d seen this year.'),('손가락이 몇 개 남았습니다.','I had fingers left over.'),('그래서 이렇게 빨랐던 걸까요?','Is that why it went so fast?')]
 TS=[0,2.8,5.4,8.3,11.4,14.4,17.2,20.7,23.8,30]
-CX,CY,SQ,NB=540,700,.40,10     # 회전면 중심, 기울여 본 비율, 구슬 수
+CX,CY,SQ,NB=540,690,.46,10     # 회전면 중심, 기울여 본 비율, 구슬 수
 I0=.10*400**2;LL=.115*2*math.pi*(400**2+I0)   # 가운데 몸체의 관성모멘트, 일정한 각운동량
 def rad(t):       # 구슬이 도는 반지름
-    k=[(0,400),(.25,400),(2.5,170),(2.9,170),(5.0,400),(5.7,400),(7.9,170),(8.7,170),(10.2,330),(11.5,330),(13.0,165),(14.2,165),(16.4,400),(23.6,400),(27.6,165),(31,165)]
+    k=[(0,400),(.2,400),(2.8,325),(5.2,325),(8.0,250),(20.9,250),(25.6,128),(31,128)]   # 안으로만 모인다
     for (a,x),(b,y) in zip(k,k[1:]):
         if a<=t<=b:return x+(y-x)*ease((t-a)/(b-a))
     return k[-1][1]
 FN=8;TT=np.arange(-2*30*FN,900*FN+1)/(30*FN);RR=np.array([rad(max(0,q)) for q in TT])
 OM=LL/(RR**2+I0);PH=np.concatenate([[0],np.cumsum((OM[1:]+OM[:-1])/2)/(30*FN)])   # 각속도 = L / I 적분
 def draw_all(st):
-    R=25;silver=orb(R,(96,130,186),(196,220,255),glow=.75);gold=orb(R,(216,128,40),(255,204,116),glow=1.0,pad=3);dim=orb(R,(34,46,70),(92,116,156),hi=.25,glow=.12)
+    R=31;silver=orb(R,(96,130,186),(196,220,255),glow=.75);gold=orb(R,(216,128,40),(255,204,116),glow=1.0,pad=3);dim=orb(R,(34,46,70),(92,116,156),hi=.25,glow=.12)
     core=orb(48,(176,190,214),(236,244,255),hi=.8,glow=.55)
     LIT=[0,3,6,1,8,4,7]     # 17.2초부터 하나씩 켜지는 일곱
     def P(r,a,z=0):return CX+r*math.cos(a),CY-z-r*SQ*math.sin(a)   # 위에서 볼 때 반시계 방향
@@ -30,7 +30,7 @@ def draw_all(st):
         # 달력 한 장: 회전면 아래 바닥
         if vA>0:
             def F(u,v):  # u:-1..1, v:0..1  바닥에 누운 종이
-                s=.80+.20*v;return CX+u*300*s,942+v*150
+                s=.80+.20*v;return CX+u*300*s,956+v*140
             c.set_source_rgba(.92,.88,.80,.10*vA);c.new_path()
             for q in((-1.06,-.06),(1.06,-.06),(1.06,1.06),(-1.06,1.06)):c.line_to(*F(*q))
             c.close_path();c.fill_preserve();c.set_source_rgba(.92,.88,.80,.55*vA);c.set_line_width(2);c.stroke()
