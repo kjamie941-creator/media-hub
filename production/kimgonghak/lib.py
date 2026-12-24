@@ -52,7 +52,8 @@ def background(base,glow,gy=620,top=None):
 def render(name,ep,ko,en,lines,nxt,bg,draw,stills=None):
     BE=(222,212,190);hd=text(f'인생역학  /  {ep}',SER,31,BE,8);me=text('MECHANICS OF LIFE',LS,22,(196,206,220),4.2)
     lb=rich(f'{ko}   ·   [[{en}]]',SAN,30,(200,172,120),(255,214,140));nx=text(nxt,SAN,28,(208,178,122))
-    L=[(a,b,rich(k,SER,60,(246,242,232)),rich(e,LI,56,(206,222,240))) for a,b,k,e in lines]
+    ks=next((z for z in range(72,60,-2) if all(ImageFont.truetype(SER[0],z,index=SER[1]).getlength(k.replace('[[','').replace(']]',''))<=860 for _,_,k,_ in lines)),60)  # 한글 자막: 가장 긴 줄이 폭 860 안에 드는 크기, 60~72(오른쪽 쇼츠 버튼을 피함)
+    L=[(a,b,rich(k,SER,ks,(246,242,232)),rich(e,LI,56,(206,222,240))) for a,b,k,e in lines]
     fr=np.zeros((H,W,4),np.uint8);S=C.ImageSurface.create_for_data(fr,C.FORMAT_RGB24,W,H,W*4);S._keep=fr
     if not stills:
         ff=subprocess.Popen(f'ffmpeg -y -v error -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r 30 -i - -c:v libx264 -crf 17 -preset veryfast -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf scale=out_color_matrix=bt709 {name}_t.mp4'.split(),stdin=subprocess.PIPE)
