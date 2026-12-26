@@ -32,3 +32,6 @@ Claude가 만든 영상·콘텐츠 원본 보관용 저장소입니다.
 | 2026-12-25 | videos/2026-12/kimgonghak-ep24-prestress.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
 | 2026-12-25 | videos/2026-12/kimgonghak-ep25-truss.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
 | 2026-12-25 | videos/2026-12/kimgonghak-ep26-supercooling.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
+| 2026-12-27 | videos/2026-12/kimgonghak-ep27-welding.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
+| 2026-12-27 | videos/2026-12/kimgonghak-ep28-rolling-friction.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
+| 2026-12-27 | videos/2026-12/kimgonghak-ep29-plastic-deformation.mp4 | 김공학 예약 대기 (schedules/kimgonghak-queue.md) |
