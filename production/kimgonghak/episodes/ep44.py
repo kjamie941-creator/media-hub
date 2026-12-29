@@ -30,5 +30,5 @@ def draw(c,fr,S,t,n,want):
     if 10.6<t<16.5:
         a=ease((t-10.6)/.5)*(1-ease((t-16)/.5))
         pasteorb(c,hand,750+255*math.cos(th[1]),860+255*math.sin(th[1]),a)
-run(44,'동역학 · 관성모멘트','MOMENT OF INERTIA',[('똑같이 무거운데','Equal in weight,'),('왜 하나만 늦게 돌까요?','why is one slow to spin?'),('무게가 바깥에 몰리면','With its mass out on the rim,'),('돌리기 어렵습니다.','a wheel is hard to start,'),('멈추기도요. [[관성모멘트]]','and hard to stop: [[inertia]].'),('새해에도 더딘 나를','Still slow in the new year,'),('너는 재촉하지 않고','you never hurried me.'),('한 번 더 밀어 주었습니다.','You gave one more push.'),('나는 언제쯤 돌기 시작할까요?','When will I start to turn?')],'인생역학  ·  김공학',background(*NAVY,700),draw,
+run(44,'동역학 · 관성모멘트','MOMENT OF INERTIA',[('남들은 벌써 도는데', 'Others are already spinning.'), ('왜 나만 늦을까요?', 'Why am I so slow?'), ('무게가 바깥에 있는 바퀴는', 'A wheel weighted at the rim'), ('시작이 느린 대신', 'is slow to start,'), ('쉽게 안 멈춥니다. [[관성모멘트]]', 'but slow to stop: [[inertia]].'), ('남과 비교하다 지친 새해,', 'A new year, tired of comparing.'), ('너는 재촉하는 대신', 'Instead of rushing me,'), ('가만히 밀어 주었습니다.', 'you gave a gentle push.'), ('내 속도여도 괜찮을까요?', 'Is my own pace okay?')],'인생역학  ·  김공학',background(*NAVY,700),draw,
  [(43,59,62,67),(40,55,59,64),(36,55,60,64),(38,54,57,62),(36,55,60,64),(43,59,62,67)],[(0.1,71),(3.0,74),(6.0,71),(9.0,76),(11.0,79),(13.5,81),(16.0,83),(18.0,79),(20.8,76),(23.8,74),(26.0,72),(27.6,71)])

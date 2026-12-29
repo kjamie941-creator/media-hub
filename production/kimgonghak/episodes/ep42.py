@@ -36,5 +36,5 @@ def draw(c,fr,S,t,n,want):
     disc(c,*B0,15,ORANGE)
     pasteorb(c,eye,*E)
     if t>18:pasteorb(c,friend,150,360,ease((t-18)/1.5))
-run(42,'광학 · 굴절','REFRACTION',[('멀쩡한 막대가','A perfectly straight stick,'),('왜 꺾여 보일까요?','why does it look bent?'),('빛은 물에서 공기로 나올 때','Leaving water for air, light'),('나아가는 방향이 바뀝니다.','changes its direction.'),('이것이 [[굴절]]입니다.','This is called [[refraction]].'),('빈 가게 앞에서 한숨 쉴 때,','I sighed at an empty shop.'),('너는 거기서 할 수 있는 일을','You named what could live there,'),('하나씩 말해 주었습니다.','one idea at a time.'),('나는 어느 쪽에서 봤을까요?','Which side was I looking from?')],'다음 편  ·  움직도르래',background(*NAVY,700),draw,
+run(42,'광학 · 굴절','REFRACTION',[('분명 곧은 막대인데', 'The stick is perfectly straight.'), ('왜 꺾여 보일까요?', 'Why does it look bent?'), ('빛은 물 밖으로 나오면서', 'As light leaves the water,'), ('방향을 살짝 바꿉니다.', 'it changes direction a little.'), ('그게 [[굴절]]입니다.', 'That is [[refraction]].'), ('내가 초라해 보이던 날,', 'On a day I felt so small,'), ('너는 다르게 보인다며', 'you said you saw it differently'), ('내 좋은 점을 말해 줬습니다.', 'and named what’s good in me.'), ('내가 본 나는 진짜였을까요?', 'Was the me I saw the real one?')],'다음 편  ·  움직도르래',background(*NAVY,700),draw,
  [(40,55,59,64),(45,57,60,64),(38,57,62,65),(43,55,59,62),(36,55,60,64),(41,57,60,65)],[(0.1,76),(3.0,71),(6.0,79),(9.0,77),(12.2,76),(15.6,84),(18.0,79),(20.8,81),(23.8,76),(26.0,74),(27.6,72)])

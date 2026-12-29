@@ -19,5 +19,5 @@ def draw(c,fr,S,t,n,want):
         a=ease((t-13.5)/1)
         line(c,[(400,py+12),(680,py+12)],SILVER,22,a)
         pasteorb(c,friend,330+40*sup,py-30,a)
-run(35,'재료역학 · 크리프','CREEP',[('아무 일도 없었는데','Nothing really happened.'),('왜 늘어나 있을까요?','So why has it stretched?'),('같은 무게가 오래 걸리면','Under one long load,'),('납은 천천히 늘어납니다.','lead slowly lengthens.'),('이것이 [[크리프]]입니다.','Engineers call it [[creep]].'),('같은 일을 여러 해 한 저녁,','Years of the same work later,'),('친구가 말없이','a friend, saying nothing,'),('내 가방을 들어 줍니다.','took my bag from me.'),('나는 얼마나 늘어났을까요?','How far have I stretched?')],'다음 편  ·  무게중심',background(*NAVY,660),draw,
+run(35,'재료역학 · 크리프','CREEP',[('별일도 없었는데', 'Nothing big happened.'), ('왜 이렇게 지칠까요?', 'So why am I so worn out?'), ('무겁지 않은 것도 오래 들면', 'Even a modest load, held long,'), ('납은 조금씩 늘어납니다.', 'slowly stretches lead.'), ('이것이 [[크리프]]입니다.', 'This is called [[creep]].'), ('괜찮다며 버틴 퇴근길,', '“I’m fine,” I said after work.'), ('친구가 아무 말 없이', 'My friend, without a word,'), ('내 가방을 들어 줍니다.', 'took my bag.'), ('나, 사실 힘들었던 걸까요?', 'Was it hard on me after all?')],'다음 편  ·  무게중심',background(*NAVY,660),draw,
  [(43,59,62,67),(38,57,62,66),(40,55,59,64),(36,55,60,64),(43,59,62,67),(38,54,57,62)],[(0.1,71),(3.0,74),(6.0,76),(9.0,74),(12.2,71),(15.2,79),(18.0,78),(20.8,74),(23.8,71),(26.2,69),(27.8,67)])

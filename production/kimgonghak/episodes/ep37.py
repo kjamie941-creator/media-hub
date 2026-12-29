@@ -27,5 +27,5 @@ def draw(c,fr,S,t,n,want):
         pasteorb(c,hit,540,y,ease((t-13)/.8)*(1-ease((t-18)/1.5)))
     if t>19:
         a=ease((t-19)/1.5);pasteorb(c,cup,810,1015,a)
-run(37,'재료역학 · 담금질과 뜨임','TEMPERING',[('더 단단해졌는데','It grew harder.'),('왜 쉽게 깨질까요?','So why does it break?'),('달군 강철을 급히 식히면','Quench hot steel and it turns'),('단단하지만 여립니다.','hard, but brittle.'),('낮게 다시 데우는 [[뜨임]]','Gentle reheating, [[tempering]],'),('꼭 해내겠다던 밤,','The night I swore to make it,'),('너는 말없이','you, without a word,'),('따뜻한 차를 놓았습니다.','set down a warm cup of tea.'),('단단하기만 하면 될까요?','Is being hard enough?')],'인생역학  ·  김공학',background(*WARM,800),draw,
+run(37,'재료역학 · 담금질과 뜨임','TEMPERING',[('강해지려고 애썼는데', 'I tried so hard to be tough.'), ('왜 더 잘 부서질까요?', 'Why do I break more easily?'), ('달군 강철을 확 식히면', 'Cool hot steel too fast:'), ('단단해도 잘 깨집니다.', 'hard, but easy to crack.'), ('살짝 다시 데우면 [[뜨임]]', 'Warm it gently: [[tempering]].'), ('센 척하고 돌아온 밤,', 'I came home acting strong.'), ('“오늘 힘들었지?”', '“Rough day?”'), ('그 말에 마음이 녹았습니다.', 'And something in me softened.'), ('꼭 강해야만 할까요?', 'Do I always have to be strong?')],'인생역학  ·  김공학',background(*WARM,800),draw,
  [(45,57,60,64),(38,57,62,65),(43,55,59,62),(36,55,60,64),(41,57,60,65),(40,56,59,64)],[(0.1,69),(3.0,76),(6.0,72),(9.0,74),(12.2,76),(15.6,81),(18.0,79),(20.8,76),(23.8,72),(26.0,71),(27.6,69)])
