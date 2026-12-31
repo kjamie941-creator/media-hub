@@ -11,6 +11,7 @@
 - 올린 뒤 상태 칸의 `대기`를 영상 링크로 바꾼다
 - **2026-12-27 운영자 지시:** EP.27~33 검수 합격. 대기 중인 EP.24~33을 번호 순서대로, 각 공개 예정 시각에 예약 발송한다(한 번에 예약해도 됨)
 - **2026-12-29 운영자 지시:** 대기 중인 EP.35~44(10편)를 일괄 예약 발송한다. 번호 순서대로, 각 공개 예정 시각(2027-01-01 20:00 ~ 01-04 20:00)에 맞춰 한 번에 예약해도 됨. 같은 날 자막을 고쳐 다시 만들었으므로 파일은 링크에서 새로 받는다
+- **2026-12-31 운영자 지시(상시):** 김공학은 매일 3편을 작성해 이 표에 `대기`로 올린다. 피클은 `대기` 편을 따로 묻지 말고 번호 순서대로 각 공개 예정 시각에 자동 예약 발송하고, 상태 칸에 링크를 적는다
 
 | EP | 공개 예정 | 용어 | 제목 | 설명 | 파일 | 상태 |
 |---|---|---|---|---|---|---|
@@ -43,3 +44,6 @@
 | 42 | 2027-01-04 (월) 07:30 | 굴절 REFRACTION | 곧은 막대가 왜 꺾여 보일까? 굴절 \| Refraction · 인생역학 EP.42 #Shorts | 물 밖으로 나온 빛은 방향을 바꿔, 곧은 막대도 꺾여 보입니다. 내가 본 나는 진짜였을까요? | [kimgonghak-ep42-refraction.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep42-refraction.mp4) | [https://youtube.com/shorts/DNXrxQo342s](https://youtube.com/shorts/DNXrxQo342s) |
 | 43 | 2027-01-04 (월) 12:30 | 움직도르래 MOVABLE PULLEY | 힘을 반만 쓸 순 없을까? 움직도르래 \| Movable Pulley · 인생역학 EP.43 #Shorts | 움직도르래는 힘을 덜어 주는 대신 줄을 두 배 당깁니다. 왜 진작 말하지 못했을까요? | [kimgonghak-ep43-movable-pulley.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep43-movable-pulley.mp4) | [https://youtube.com/shorts/kEI-fQLg1lI](https://youtube.com/shorts/kEI-fQLg1lI) |
 | 44 | 2027-01-04 (월) 20:00 | 관성모멘트 MOMENT OF INERTIA | 왜 나만 늦을까? 관성모멘트 \| Moment of Inertia · 인생역학 EP.44 #Shorts | 바깥이 무거운 바퀴는 늦게 돌지만 쉽게 멈추지 않습니다. 내 속도여도 괜찮을까요? | [kimgonghak-ep44-moment-of-inertia.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2026-12/kimgonghak-ep44-moment-of-inertia.mp4) | [https://youtube.com/shorts/yz_tl0cZfyI](https://youtube.com/shorts/yz_tl0cZfyI) |
+| 45 | 2027-01-05 (화) 07:30 | 장력 TENSION | 잘하려 할수록 왜 버거울까? 장력 \| Tension · 인생역학 EP.45 #Shorts | 팽팽하게 건 줄은 더 큰 힘을 받고, 조금 처지게 두면 덜 받습니다. 왜 그리 팽팽했을까요? | [kimgonghak-ep45-tension.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2027-01/kimgonghak-ep45-tension.mp4) | 대기 |
+| 46 | 2027-01-05 (화) 12:30 | 비열 SPECIFIC HEAT | 너는 왜 늘 따뜻할까? 비열 \| Specific Heat · 인생역학 EP.46 #Shorts | 같은 양이라면 물은 돌보다 천천히 식습니다. 그 온기는 어디서 왔을까요? | [kimgonghak-ep46-specific-heat.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2027-01/kimgonghak-ep46-specific-heat.mp4) | 대기 |
+| 47 | 2027-01-05 (화) 20:00 | 세차운동 PRECESSION | 기운 날엔 꼭 쓰러져야 할까? 세차운동 \| Precession · 인생역학 EP.47 #Shorts | 도는 팽이는 기울어도 바로 쓰러지지 않고 축이 원을 그립니다. 오늘은 그거면 될까요? | [kimgonghak-ep47-precession.mp4](https://raw.githubusercontent.com/kjamie941-creator/media-hub/main/videos/2027-01/kimgonghak-ep47-precession.mp4) | 대기 |
