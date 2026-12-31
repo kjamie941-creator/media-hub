@@ -12,8 +12,8 @@
 | 02 | 2026-12-22 게시 | 양양 낙산사 | 아직 일어나지도 않은 일로 왜 잠을 설칠까요? \| 낙산사 | (기게시) | `공개 완료 (12-30 실측 3회)` · [https://www.youtube.com/shorts/khyh98ukG0I](https://www.youtube.com/shorts/khyh98ukG0I) |
 | 03 | 2026-12-22 게시 | 고창 선운사 | 친구의 좋은 소식에 왜 내 나이부터 셀까요? \| 선운사 | (기게시) | `공개 완료 (12-30 실측 3회)` · [https://www.youtube.com/shorts/11to-M51R6w](https://www.youtube.com/shorts/11to-M51R6w) |
 | 04 | 2026-12-23 게시 | 구례 사성암 | 칭찬 열 마디보다 왜 비난 한마디가 오래 남을까요? \| 사성암 | (기게시) | `공개 완료 (12-30 실측 655회)` · [https://www.youtube.com/shorts/7tS882Zn9UU](https://www.youtube.com/shorts/7tS882Zn9UU) |
-| 05 | 2026-12-31 21:30 예정 | 합천 해인사 | 한 해의 마지막 밤, 왜 못다 한 일이 먼저 떠오를까요? \| 해인사 | `deliverables/kim_bulgyo/ep05/kim_bulgyo_05_해인사_upload.mp4` (5.09MB) | `대기` (2026-12-31 제작·검수 완료 · 업로드 한도로 예약 보류) |
-| 06 | 2027-01-01 06:30 예정 | 여수 향일암 | 새해 첫 아침, 왜 다짐부터 겁이 날까요? \| 향일암 | `deliverables/kim_bulgyo/ep06/kim_bulgyo_06_향일암_upload.mp4` (5.11MB) | `대기` (2026-12-31 제작·검수 완료 · 업로드 한도로 예약 보류) |
+| 05 | 2026-12-31 21:30 예정 | 합천 해인사 | 한 해의 마지막 밤, 왜 못다 한 일이 먼저 떠오를까요? \| 해인사 | `deliverables/kim_bulgyo/ep05/kim_bulgyo_05_해인사_upload.mp4` (5.62MB) | `대기` (2026-12-31 제작·검수 완료 · 업로드 한도로 예약 보류) |
+| 06 | 2027-01-01 06:30 예정 | 여수 향일암 | 새해 첫 아침, 왜 다짐부터 겁이 날까요? \| 향일암 | `deliverables/kim_bulgyo/ep06/kim_bulgyo_06_향일암_upload.mp4` (5.63MB) | `대기` (2026-12-31 제작·검수 완료 · 업로드 한도로 예약 보류) |
 
 새 회차(05~)는 이 표에 `대기`로 추가하면 된다.
 
