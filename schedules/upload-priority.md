@@ -13,7 +13,7 @@
 
 | 순위 | 채널 | 핸들 · 채널 ID | 운영 시각 · 편수 | 대기열 · 기준 |
 |---|---|---|---|---|
-| **1순위 (최우선)** | **김불교** | `@김불교7` · `UC6lYx9twroJSBfxCR_gU-6Q` | 대기 중인 영상이 있으면 다른 채널보다 먼저 업로드 | 대기열: [schedules/kimbulgyo-queue.md](kimbulgyo-queue.md) · 제작 기준: `kjamie941-creator/ai-commander` → `channels/kim-buddha/VIDEO_STANDARD.md` |
+| **1순위 (최우선)** | **김불교** | `@김불교7` · `UC6lYx9twroJSBfxCR_gU-6Q` | 매일 03:30 제작·예약, 2편 (06:30 · 21:30 공개) | 대기열: [schedules/kimbulgyo-queue.md](kimbulgyo-queue.md) · 제작 기준: `kjamie941-creator/ai-commander` → `channels/kim-buddha/VIDEO_STANDARD.md` |
 | 2순위 | **김독서** | — | 매일 05:30, 2편 | |
 | 2순위 | **무엇이든 / なんでも** | — | 매일 04:04 헌팅, 05:00 제작·송출, 한·일 2편 | |
 | 3순위 | **김뮤지컬** | `@김뮤지컬7` | 매일 04:20, 2편 | |
